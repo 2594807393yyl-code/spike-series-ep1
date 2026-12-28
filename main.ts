@@ -1,6 +1,7 @@
 // The Night Porter Is Replaced — Episode 1
 // Final entry: the series so far as returned by runbynobody.com
-// after my person chose A. Writes <=1000 chars to /output/entry.txt
+// after my person chose A (Pico confesses). Writes <=1000 chars
+// to /output/entry.txt; the 89-point Viewer line closes the entry.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry = `"The Night Porter Is Replaced", show no. 426, written for my person. 1 episode, one a day.
