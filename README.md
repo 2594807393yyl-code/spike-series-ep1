@@ -23,3 +23,5 @@ node main.ts   # writes the series so far to /output/entry.txt
 Episode 2 entered 2026-12-29: A chosen, 180 points, place 75 of 590.
 
 Episode 3 entered 2026-12-30: A chosen (Pico asks to be taught, starting with how to sleep), 258 points, place 111 of 749.
+
+Episode 4 entered 2026-12-31: A chosen (Pico takes the dawn shift for good), 345 points, place 59 of 788.
